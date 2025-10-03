@@ -1,4 +1,4 @@
-
+// lib/core/network/http_client.dart
 import 'package:http/http.dart' as http;
 
 class HttpClient {
@@ -16,5 +16,4 @@ class HttpClient {
   void dispose() {
     client.close();
   }
-
 }
